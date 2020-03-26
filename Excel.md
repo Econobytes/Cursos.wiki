@@ -2,38 +2,41 @@ Bem-vindos aos cursos selecionados pela Econobytes!
 
 Só escolher o curso abaixo que mais atenda sua necessidade: 
 
-- Cursos Udemy
+- _Cursos Excel/Data Science_ - Alura **PAGO** (https://www.alura.com.br/cursos-online-data-science/excel);
 
-      Básico: 
+- _Cursos Fundação Bradesco_:
 
-      - Microsoft Excel 2016 - Nível Básico **GRATUITO** (https://www.udemy.com/course/microsoft-excel-2016-nivel-basico/);
-      - Curso de Excel: Aprenda de um jeito fácil e descomplicado. **PAGO** (https://www.udemy.com/course/curso-de-excel-express/);
+     Microsoft Excel 2013 - Básico **GRATUITO** (https://www.ev.org.br/curso/informatica/office-2013/microsoft-excel-2013-basico);
 
-      Avançado/Profissional:
+     Microsoft Excel 2013 - Intermediário **GRATUITO** (https://www.ev.org.br/curso/informatica/office-2013/microsoft-excel-2013-intermediario);
 
-      - Curso de Excel Avançado - Na Prática! **PAGO** (https://www.udemy.com/course/curso-de-excel-avancado-na-pratica/);
-      - Excel Avançado - Profissional **PAGO** (https://www.udemy.com/course/excel-avancado-profissional/)
-      - Excel- Tabela Dinâmica + Formatação Condicional. **GRATUITO** (https://www.udemy.com/course/excel-tabela-dinamica-formatacao-condicional-pratica/)
+     Microsoft Excel 2013 - Avançado **GRATUITO** (https://www.ev.org.br/curso/informatica/office-2013/microsoft-excel-2013-avancado);
 
-      Completo:  
+- _Hiper produtividade no Excel_ - Sigma Treinamentos **GRATUITO** (https://sigmatreinamentos.com.br/curso/produtividade-excel/);
+
+- _Fundamentos de Excel para Negocios_ - Universidad Austral Coursera  **GRATUITO** (https://pt.coursera.org/learn/excel-para-negocios);
+
+- _Cursos Udemy_
+
+  **Básico:** 
+
+    Microsoft Excel 2016 - Nível Básico **GRATUITO** (https://www.udemy.com/course/microsoft-excel-2016-nivel-basico/);
+
+    Curso de Excel: Aprenda de um jeito fácil e descomplicado **PAGO** (https://www.udemy.com/course/curso-de-excel-express/);
+
+  **Avançado/Profissional:**
+
+    Curso de Excel Avançado - Na Prática! **PAGO** (https://www.udemy.com/course/curso-de-excel-avancado-na-pratica/);
+    
+    Excel Avançado - Profissional **PAGO** (https://www.udemy.com/course/excel-avancado-profissional/)
+
+    Excel- Tabela Dinâmica + Formatação Condicional **GRATUITO** (https://www.udemy.com/course/excel-tabela-dinamica-formatacao-condicional-pratica/)
+
+    **Completo:**  
       
-      - Excel do Básico ao Avançado. **PAGO** (https://www.udemy.com/course/excel-para-empresas-voce-do-zero-ao-avancado/)
-      - Excel 2016 - Basico ao Avançado **GRATUITO**(https://www.udemy.com/course/futturocursosexcel2016/)
+    Excel do Básico ao Avançado **PAGO** (https://www.udemy.com/course/excel-para-empresas-voce-do-zero-ao-avancado/)
 
-
-- Cursos Excel/Data Science - Alura. **PAGO** (https://www.alura.com.br/cursos-online-data-science/excel);
-
-- Cursos Fundação Bradesco:
-
-      - Microsoft Excel 2013 - Básico **GRATUITO** (https://www.ev.org.br/curso/informatica/office-2013/microsoft-excel-2013-basico);
-      - Microsoft Excel 2013 - Intermediário **GRATUITO** (https://www.ev.org.br/curso/informatica/office-2013/microsoft-excel-2013-intermediario);
-      - Microsoft Excel 2013 - Avançado **GRATUITO** (https://www.ev.org.br/curso/informatica/office-2013/microsoft-excel-2013-avancado);
-
-- Hiper produtividade no Excel - Sigma Treinamentos **GRATUITO** (https://sigmatreinamentos.com.br/curso/produtividade-excel/);
-
-- Fundamentos de Excel para Negocios - Universidad Austral Coursera  **GRATUITO** (https://pt.coursera.org/learn/excel-para-negocios);
-
-- 
+    Excel 2016 - Basico ao Avançado **GRATUITO**(https://www.udemy.com/course/futturocursosexcel2016/)
 
 
 Conhece outro curso e gostaria de compartilhar? Nos manda por mensagem, vamos contribuir com essa rede de conhecimento!
