@@ -38,6 +38,11 @@ Só escolher o curso abaixo que mais atenda sua necessidade:
 
     Excel 2016 - Basico ao Avançado **GRATUITO**(https://www.udemy.com/course/futturocursosexcel2016/)
 
+- __Playlist Youtube__
+
+    Microsoft Excel - Karine Lago (https://www.youtube.com/playlist?list=PLV-9aagMq_kp8KqzVXFZvaLzXwt9jeQCk)
+
+    Curso Básico de Excel - Ninja do Excel (https://www.youtube.com/watch?v=I2taMQ3j6qo&list=PL_Q1UZN6PAWqrBdTnR7blwmzGXmkPzMVY)
 
 Conhece outro curso e gostaria de compartilhar? Nos manda por mensagem, vamos contribuir com essa rede de conhecimento!
 
