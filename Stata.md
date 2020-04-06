@@ -12,3 +12,4 @@ Só escolher o curso abaixo que mais atenda sua necessidade:
 
 - _Introduction to Stata_ - Udemy **PAGO** (https://www.udemy.com/course/introduction-to-stata/).
 
+Conhece outro curso e gostaria de compartilhar? Nos manda por mensagem, vamos contribuir com essa rede de conhecimento!
